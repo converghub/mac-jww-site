@@ -1,0 +1,9 @@
+title: JWW Viewer for Mac
+lang: ja
+markdown: kramdown
+theme: minima
+url: "https://converghub.github.io"
+baseurl: "/mac-jww-site"
+repository: "converghub/mac-jww-site"
+exclude:
+  - hosting.md

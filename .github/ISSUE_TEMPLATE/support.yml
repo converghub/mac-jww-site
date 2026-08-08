@@ -1,0 +1,51 @@
+name: Support request
+description: Public, non-confidential support for JWW Viewer for Mac
+title: "[Support] "
+labels:
+  - support
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include or attach drawings, purchase receipts,
+        personal data, client information, file paths, API keys, logs, or crash reports.
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Public-information confirmation
+      options:
+        - label: I confirm this report contains no drawing or confidential information.
+          required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      placeholder: e.g. 1.0 (1)
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: e.g. macOS 15.6
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Describe only non-confidential actions. Do not attach the drawing.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
