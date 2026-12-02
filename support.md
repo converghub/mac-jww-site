@@ -5,7 +5,9 @@ permalink: /support/
 ---
 
 # Support — Sashigane
-最終更新: 2026-10-25
+最終更新: 2026-12-02
+
+対応環境は Appleシリコン搭載の Mac と macOS 27 以降です。
 
 ## お問い合わせ窓口 / Contact
 - メールでのお問い合わせは [kominka.tech@gmail.com](mailto:kominka.tech@gmail.com) へ。最初はアプリと macOS のバージョン、操作、困っていることを文章でお知らせください。図面、診断 ZIP、画面写真、購入情報は添付しないでください。

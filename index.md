@@ -6,7 +6,7 @@ permalink: /
 
 # Sashigane
 
-Sashigane は Jw_cad (JWW/JWC) 図面を macOS 27 以降で閲覧できる非公式ビューアです。
+Sashigane は Jw_cad (JWW/JWC) 図面を macOS 27 以降で閲覧できる非公式ビューアです。Appleシリコン搭載の Mac に対応します。
 高速なズーム/パン、レイヤー切替、PDF 出力を備え、図面レビューを快適にします。
 DXF へ変換するときは、互換診断で未対応の図形や外部画像に関する注意を確認できます。
 
