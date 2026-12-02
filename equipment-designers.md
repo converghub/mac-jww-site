@@ -1,12 +1,12 @@
 ---
 layout: default
-title: 設備設計者向け JWW Viewer for Mac
+title: 設備設計者向け Sashigane
 permalink: /equipment-designers/
 ---
 
-# 設備設計者向け JWW Viewer for Mac
+# 設備設計者向け Sashigane
 
-JWW Viewer for Mac は、電気設備・機械設備・配管・弱電などの JWW/JWC 図面を Mac で確認し、PDF/DXF へ渡すための非公式ビューアです。
+Sashigane は、電気設備・機械設備・配管・弱電などの JWW/JWC 図面を Mac で確認し、PDF/DXF へ渡すための非公式ビューアです。
 
 ## Primary Workflow
 

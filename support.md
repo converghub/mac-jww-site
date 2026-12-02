@@ -4,56 +4,122 @@ title: Support
 permalink: /support/
 ---
 
-# Support — JWW Viewer for Mac
-最終更新: 2026-08-09
+# Support — Sashigane
+最終更新: 2026-10-25
 
 ## お問い合わせ窓口 / Contact
+- メールでのお問い合わせは [kominka.tech@gmail.com](mailto:kominka.tech@gmail.com) へ。最初はアプリと macOS のバージョン、操作、困っていることを文章でお知らせください。図面、診断 ZIP、画面写真、購入情報は添付しないでください。
 - 公開サポート: [GitHub Issues](https://github.com/converghub/mac-jww-site/issues)
-- 通常は 2 営業日以内の一次返信を目標としますが、SLA ではありません。
+- 返信期限や解決までの日数は確約していません。
 - Issue は公開されます。図面、購入レシート、個人情報、顧客名、住所、API key、ログなどの機密情報を投稿・添付しないでください。
+
+<a id="drawing-guide"></a>
+
+## Jw_cad移行チュートリアル
+
+1. 受け取った JWW・JWC は原本を保管し、作業用コピーを開きます。外部画像がある場合は、フォルダの位置関係も保ってください。
+2. レイヤ表示を切り替え、文字・画像・縮尺を確認します。互換性の警告が出たら、対象箇所を元の図面や PDF と見比べます。
+3. 閲覧用に渡す場合は単票 PDF に書き出し、用紙サイズ・文字の欠け・線の濃さを確認します。DXF が必要な場合は Pro で書き出し、画像を同梱したフォルダを相手の CAD で開きます。
+4. 対応する JWW を編集した場合は別名で保存し、元の作成環境で開き直してから渡します。アプリが保存を拒否した場合は、開いている図面を保持して、下の「保存できない」を参照してください。
+
+## 困ったときの安全な進め方
+
+未保存の編集や復旧候補があるときは、その図面を閉じたり、強制終了・再インストール・設定の初期化をしたりする前に、次の案内を確認してください。エラーを消すために原本、復旧用ファイル、Keychain の項目を削除しないでください。処理結果が不明な場合は、同じ操作を繰り返さず、その状態を報告してください。
+
+### 図面が開けない
+
+表示されたエラーの種類を確認してください。ファイルの移動やアクセス許可が原因の場合は、未保存の編集がないことを確認してから、メニューの `図面を開く…` で手元の原本を選び直します。ファイルの拡張子を変えて開き直したり、同名の別ファイルで置き換えたりしないでください。読み取り専用で表示できた場合も、編集・保存が可能になったとは限りません。復旧候補に関する警告がある場合は、下の案内へ進んでください。
+
+### 保存できない
+
+未保存の図面を開いたまま、`ドキュメント > 保存互換性を確認…` で警告を確認してください。保存先の許可・容量不足と、未対応の図形・保存安全性の問題は対処が異なります。`別名で保存…` が利用できる場合は、新しい名前と保存先を選び、既存の原本を置き換えないでください。読み取り専用や未対応内容によって保存を拒否された場合は、別名保存や拡張子変更で回避せず、拒否の概要を報告してください。保存が成功しても、納品前には保存したコピーを元の作成環境で確認してください。
+
+### 元図面と表示が違う
+
+原本を上書きせず、表示しているレイヤ、尺度、`保存互換性を確認…` の警告を確認してください。元の作成環境の表示やPDFと比べ、文字・寸法・線・画像のどこが違うかを整理します。表示されない要素を、不要な要素と判断して削除しないでください。初回の問い合わせには図面や画面全体を添付せず、違いの種類だけを記載してください。
+
+### DXFで画像が表示されない
+
+DXF書き出し設定で「画像を同梱」を選ぶと、DXFと画像を「図面名_DXF」フォルダにまとめます。画像を含むDXFから書き出す場合は、画像枠を選び、画像ファイルを再リンクしてください。内側を隠す切り抜きの同梱にはR2013またはR2018が必要です。画像を読めないときは、フォルダを公開する前に理由を表示します。共有するときはフォルダごと渡し、受取側のCADで画像・位置・尺度を確認してください。外部CADで移動後の表示は未検証です。外部リンクを選ぶと完全なファイルパスが残る場合があります。共有前に参照先を確認してください。
+
+### 購入したのにProが使えない
+
+購入画面に確認中・復元中の表示がある場合は、完了結果を確認し、再購入を繰り返さないでください。購入時と同じApple IDを使用していることを手元で確認し、`Sashigane > 購入情報を復元` を実行できます。復元後も編集できない場合は、購入状態と読み取り専用・保存安全性の警告を分けて確認してください。購入の復元によって保存上の警告が解消するとは限りません。未保存編集や設定を消さず、公開IssueにApple ID・レシート・取引番号を記載しないでください。
+
+### 復旧候補がある、または復旧できない
+
+原本と復旧候補の両方をそのまま保持してください。どちらが新しいか分からない状態で、片方をもう片方へ上書きしたり、「消去」操作を選んだりしないでください。認証・読み込みに失敗した候補も、不要なファイルと判断して削除しないでください。画面の対象・内容・操作結果を確認できない場合は復旧操作を止め、警告の概要と「未保存編集の有無」「原本と候補を保持しているか／不明」を報告してください。バックアップからの復元も、現在の原本や候補を置き換える前に個別に確認します。
+
+### 容量不足のあと、復旧候補を操作できない
+
+まず、図面・復旧用ファイル以外の不要なファイルを整理するなどして、保存先の空き容量を確保してください。利用量の上限がある保存先では、空き容量があっても書き込めない場合があります。未保存の図面は開いたままにし、原本・復旧候補・Keychainを削除しないでください。
+
+容量不足で書き込みの途中状態が残ると、安全に採用できるかを確認するため、復旧候補の操作が停止する場合があります。空きを増やしても、隔離が自動解除されるとは限りません。
+
+復旧画面に「図面を救出…」または「コピーを救出…」が表示される候補は、その操作から**既存ファイルのない、新しい保存先**を選べます。実行時にも対象を検証し、確認できたコピーだけを取り出します。元の復旧領域は変更せず、隔離を維持します。救出の成功は、元の領域で保存・削除を再開できることを意味しません。図面として救出した場合は、コピーを開いて内容を確かめ、元の候補も保持してください。
+
+救出ボタンが表示されない、または検証が拒否された場合は、内部ファイルの名前変更・移動・削除や、繰り返しの強制終了で解除しようとせず、操作が止まっていることと未保存編集の有無をサポートへ伝えてください。データが存在することと、正常な図面として復旧できることは別の状態です。
+
+### 保存を拒否された理由を伝える
+
+診断の「意味の不一致」は、生成した候補と期待した図面の内容が一致しなかった状態です。「競合」は保存中の編集や原本の外部更新など、「対応範囲外」は現在保存できない内容、「検証不能」は保存を安全に進めるための確認が完了しなかった状態を示します。どの分類でも、保存が完了したと判断して原本や編集内容を消さないでください。理由が分類されていない場合は推測せず、その旨を伝えてください。
+
+診断ZIPは内容を確認してから利用者が保存するものです。ファイル名や警告文などが含まれるため、ZIP全体を公開Issueへ添付しないでください。最初の連絡は以下の最小情報だけで十分です。
+
+## 最初に伝える情報
+
+上記のメール窓口または公開 [GitHub Issues](https://github.com/converghub/mac-jww-site/issues) のサポートフォームを使用してください。まず文章だけで、次の情報を伝えれば十分です。不明な項目は「不明」で構いません。
+
+- 問題の種類と、行った操作・期待した結果・実際の結果
+- アプリのバージョン／build番号、macOSのバージョン
+- ファイル形式（JWW、JWC、DXFなど。ファイル名や完全なパスは不要）
+- 未保存編集や復旧候補の有無、現在も保持しているか
+- 機密情報を除いたエラーの概要（メッセージ全文の貼付けは不要）
+
+図面が必要になった場合も、先に安全な受渡し先と利用目的を確認します。共有権限のある最小再現用コピーを用意し、顧客情報や図面文字を除去できていることを確認するまでは送信しないでください。元図面を匿名化作業で上書きしないでください。
 
 ## よくある質問 (FAQ)
 1. **Q: Jw_cad 公式アプリですか？**
    - A: 本アプリは非公式ビューアであり、Jw_cad 開発元とは提携していません。
 2. **Q: Pro 機能のライセンスは Mac 間で共有できますか？**
-   - A: 同一 Apple ID でサインインしていれば、`復元` ボタンから購入を再適用できます（Family Sharing 対応予定）。
+   - A: 購入時と同じApple IDを使用している場合は、`Sashigane > 購入情報を復元` で購入状態の確認を試せます。確認結果やエラーはアプリの表示を確認してください。ファミリー共有には対応していません（Pro と14日間の体験のどちらも）。
 3. **Q: 図面が開けない／描画が崩れる場合は？**
    - A: まず [GitHub Issues](https://github.com/converghub/mac-jww-site/issues) に、機密情報を除いた再現手順、macOS とアプリのバージョン、期待結果、実際の結果だけを投稿してください。公開 Issue へ図面を添付しないでください。匿名化・最小化したサンプルが必要な場合も、安全な受渡し方法を個別に案内するまでは送信しないでください。
 4. **Q: AI アシストは何を送信しますか？**
-   - A: ユーザーが選択した範囲（メタデータ／概要／全文）のみ送信します。送信しない運用も可能です。
-5. **Q: ローカルAIなら図面は完全に端末内だけですか？**
-   - A: アプリは自動送信しませんが、ローカル/private endpoint を指定した場合もアプリ外プロセスへ payload を渡します。送信範囲の確認と明示操作は毎回必要です。詳しくは [Privacy Policy]({{ site.baseurl }}/privacy#ネットワーク通信) を確認してください。
+   - A: この版には AI アシスト、Codex CAD チャット、DWG のクラウド変換、AI クライアント（MCP）との連携は含まれていません。図面の内容を外部のサービスや AI へ送る機能はありません。
+5. **Q: インターネットに接続しなくても使えますか？**
+   - A: 図面の表示・編集・保存は端末内で行いますが、Pro の購入状況の確認に Apple の App Store と通信するため、完全なオフライン動作は保証しません。詳しくは [Privacy Policy]({{ site.baseurl }}/privacy#ネットワーク通信) を確認してください。
 6. **Q: Beta参加フォームでは何を送信しますか？**
    - A: Beta参加は現在募集していません。将来フォームを公開する場合も、参加連絡に必要なメールアドレス、利用環境、用途、希望機能だけを対象とし、図面ファイルはフォームでは収集しません。
 7. **Q: Jw_cad移行チュートリアルはありますか？**
-   - A: バックアップ、JWW/JWC閲覧、PDF/DXF共有、互換診断、Save As、外部確認の手順を初回リリースのヘルプとして準備中です。Mac版Jw_cadや完全互換を主張しません。
+   - A: このページの [Jw_cad移行チュートリアル](#drawing-guide) で、原本の保管から確認・受け渡しまでを案内しています。Mac版Jw_cadや完全互換を主張しません。
 8. **Q: 法人利用や複数台導入はできますか？**
    - A: 公開可能な範囲の予定台数、配布方法、セキュリティ要件を [GitHub Issues](https://github.com/converghub/mac-jww-site/issues) からお問い合わせください。図面ファイルは自動送信されません。現時点では法人向け SLA は未提供で、MDM や Apple Business Manager の対応は個別確認です。社名や契約情報などの非公開情報は Issue に記載しないでください。
 9. **Q: Codex CADチャットで図面を描くには？**
-   - A: Proを有効にし、別のTerminalで`codex app-server --listen ws://127.0.0.1:4500`を起動してから、CADインスペクタの`Codex CADチャット`を使います。汎用作図と電気CAEは別mode・別threadです。送信前の確認はrequestごとに必要です。送るのは指示文とbounded metadataで、図面file bytes・file path・key/tokenをmodel contextへ自動追加しません。電気CAEのread-only queryは明示object typeのtyped detailだけを1 request累積8 calls / 128 objects / 256 KiBまで返し、description、attributes、approval/source payload等を除外します。ただし指示文は入力どおり送るため、指示に書いた機密情報は送信されます。指示・metadata・同一会話の過去contextはCodex CLI設定に従ってOpenAIまたは設定済みmodel providerへ送られます。任意のcapability tokenでWebSocket peer認証もできますが、現在のWebSocket/dynamic toolはexperimentalであり、App Store配布版での一般提供はsandboxed release acceptance完了後に案内します。
+   - A: この版には Codex CAD チャットは含まれていません。
 10. **Q: 電気CAEで何ができますか？**
    - A: 現行の実装境界では、`ElectricalProject`を正本としてDevice/Terminal/Net/Wire、Contactとladder Coil、記号・部品、盤配置を管理します。device・terminal追加、複数端子net/wire接続、DRC、採番preview/apply、相互参照、BOM/terminal/wire/cable/PLC I/O帳票、relay scenario評価、panel physical DRCを提供します。semantic viewを明示投影すると、主回路・制御回路に加えenclosure/DIN rail/duct/device footprintを含む盤内配置もCAD/PDF/DXFへ描画し、同一版の重複投影は避け、更新時は1 transactionで置換します。代表案件としてDOL motor starter fixtureを収録しています。これは汎用の電気設計認証や任意案件の自動完成を意味しません。
 11. **Q: Codexの電気変更は自動反映されますか？**
-   - A: いいえ。`electrical_submit_plan`はpreviewだけを生成し、before/after DRCと変更概要を表示します。明示承認した場合だけsemantic projectをatomic commitし、1回のUndoで全体を戻せます。非公開fieldの消失を防ぐため、Codexのwhole-object upsertは新規IDだけを許可し、既存object編集とprofile変更は現行manual UIへ戻します。削除、定格、導体仕様、安全関連回路等は追加確認が必要で、unwaived DRC errorが残るpreviewは反映できません。
+   - A: この版には Codex との連携は含まれていません。電気の変更は画面の操作だけで行います。
 12. **Q: 電気図面はどの形式で保存・共有できますか？**
    - A: semantic projectは元図面に隣接するversioned sidecarへ保存・再読込します。壊れた/別本体用のsidecarは上書きせず、理由を表示し、ユーザー確認でtimestamp付きquarantineへ退避できた場合だけ再作成します。成果物bundleにはproject JSON、DRC、相互参照、BOM/terminal/wire/cable/PLC I/OのJSON/CSVとloss manifestを含められます。PDF/DXFはflat drawingとして出力し、失われるsemantic情報をmanifestへ記録します。現行のnative JWW writerは新規電気図面、text/symbol/polyline、semantic round-tripを保証できないため、JWW出力はtyped blockerとして拒否し、silent lossは行いません。
 13. **Q: DRCやシーケンス検証に通れば安全・規格適合ですか？**
    - A: いいえ。local deterministic checkはsoftware上の構造・接続・scenario・盤配置規則を確認する証跡です。professional engineering review、FAT、SAT、現地commissioning、法令・規格適合性評価は別途、資格者や関係者が実施して証跡を残してください。
 
 ## Log／診断情報の提供方法
-1. メニュー `ヘルプ > 診断ログを表示` を開き、該当する最新ログを Finder で表示します。
-2. クラッシュ診断が必要な場合は、端末内 `Application Support/MacJWW/CrashReports` の該当ファイルを確認してください。
-3. 公開 Issue には再現手順と機密性のない診断概要だけを記載してください。ログやクラッシュ診断は自動送信されません。
-4. ログ、図面、クラッシュ診断に個人情報や社外秘情報が含まれる場合、公開 Issue へは添付しないでください。安全な受渡し方法が個別に提示されるまで送信しないでください。
+1. 図面を開いている場合は、メニュー `ワークスペース > 操作ログを表示` で、問題が起きた操作を確認します。図面の警告は `ワークスペース > Diagnostics を開く` から確認できます。図面を開けない場合は、表示されたエラーの概要だけを報告してください。ログ取得のために別の図面を開く必要はありません。
+2. 公開 Issue には再現手順と機密性のない診断概要だけを記載してください。ログやクラッシュ診断は自動送信されません。
+3. 診断ZIPやログの提供を案内された場合は、共有前に内容を確認し、図面文字、ファイル名・完全なパス、画像、key/token、Apple ID、購入情報が含まれていないか確認してください。除外できない場合は、送信を止めてください。
+4. ログ、図面、クラッシュ診断は公開 Issue へ添付せず、安全な受渡し方法が個別に提示されるまで送信しないでください。診断のために原本や唯一の復旧候補を削除する必要はありません。
 
 ## Refund & Billing
 - Mac App Store の返金は Apple サポート（reportaproblem.apple.com）にて申請してください。
-- Pro 機能は買い切り型のアプリ内課金です。別の Mac でも同じ Apple ID で「復元」を実行すると利用を再開できます。
+- Pro 機能は買い切り型のアプリ内課金です。別の Mac では、購入時と同じApple IDで `購入情報を復元` を試し、アプリが表示する確認結果を確認してください。
 
 ## Accessibility
 - VoiceOver: レイヤーマトリクス、計測ツールの主要操作にラベルを設定しています。
-- キーボード操作: ショートカット一覧はメニュー `ヘルプ > ショートカット` で確認可能です。
+- キーボード操作: 各メニュー項目の右側に、設定されているショートカットが表示されます。
 
 ---
 
-For English support, open a public [GitHub Issue](https://github.com/converghub/mac-jww-site/issues) with a non-confidential description of the problem. Do not post drawings, purchase receipts, personal data, client information, API keys, logs, or crash reports. Diagnostics are never uploaded automatically. We aim to send an initial response within two business days (JST), but this is not an SLA.
+For English support, email [kominka.tech@gmail.com](mailto:kominka.tech@gmail.com) with a text-only description and no attachments, or open a public [GitHub Issue](https://github.com/converghub/mac-jww-site/issues) with the app/macOS versions, file format, non-confidential steps, expected and actual results, and whether unsaved edits or recovery candidates remain. Keep the original drawing and recovery files. If a save fails or its result is unclear, avoid closing the drawing, forcing a quit, overwriting files, or repeating the operation. Do not post drawings, purchase receipts, personal data, client information, file paths, API keys, logs, or crash reports. Review any requested diagnostic package before sharing through an individually agreed channel; stop if confidential content cannot be excluded. Diagnostics are never uploaded automatically. No response or resolution deadline is guaranteed.

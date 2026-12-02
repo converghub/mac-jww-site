@@ -6,9 +6,9 @@ permalink: /terms/
 
 # 利用規約
 
-最終更新: 2026-08-09
+最終更新: 2026-12-02
 
-この利用規約は、JWW Viewer for Mac（以下「本アプリ」）の利用条件を定めるものです。本アプリを利用することで、利用者は本規約に同意したものとみなされます。
+この利用規約は、Sashigane（以下「本アプリ」）の利用条件を定めるものです。本アプリを利用することで、利用者は本規約に同意したものとみなされます。
 
 ## 1. 非公式ツール
 
@@ -20,11 +20,11 @@ permalink: /terms/
 
 ## 3. Pro 機能と購入
 
-Pro 機能は App Store のアプリ内課金で提供される予定です。正式な価格、提供機能、返金条件は App Store Connect と App Store の表示に従います。購入、復元、返金、失効は Apple の決済・アカウントシステムにより処理されます。
+Pro は App Store の買い切り型アプリ内課金です。14日間の無料体験は自動で有料購入に移行しません。購入前にアプリに表示される価格をご確認ください。購入、復元、返金、失効は Apple の決済・アカウントシステムにより処理されます。
 
 ## 4. 外部送信
 
-図面ファイル、AI リクエスト、クラッシュ診断は自動送信されません。AI、DWG 変換、サポート bundle、クラッシュ診断共有など外部送信を伴う機能を提供する場合は、利用者が送信範囲を確認して明示的に選択した場合のみ送信します。
+この版には AI アシスト、クラウド DWG 変換、MCP 連携は含まれていません。図面やクラッシュ診断を開発者に自動送信することはありません。サポート資料の共有は、利用者が内容と渡し先を確認して選択します。商品情報と購入状況の確認には Apple の App Store と通信します。
 
 ## 5. 禁止事項
 
@@ -43,15 +43,15 @@ Pro 機能は App Store のアプリ内課金で提供される予定です。�
 
 ## 8. 連絡先
 
-本規約に関する一般的な問い合わせは、機密情報を含めず [GitHub Issues](https://github.com/converghub/mac-jww-site/issues) へ投稿してください。Issue は公開されるため、図面、個人情報、購入情報、顧客情報を記載・添付しないでください。
+本規約に関するお問い合わせは [kominka.tech@gmail.com](mailto:kominka.tech@gmail.com) へ、添付なしの文章でお知らせください。一般的な質問は、機密情報を含めず [GitHub Issues](https://github.com/converghub/mac-jww-site/issues) へ投稿してください。Issue は公開されるため、図面、個人情報、購入情報、顧客情報を記載・添付しないでください。
 
 ---
 
 # Terms of Use
 
-Last updated: 2026-08-09
+Last updated: 2026-12-02
 
-These terms govern use of JWW Viewer for Mac (the "App"). By using the App, you agree to these terms.
+These terms govern use of Sashigane (the "App"). By using the App, you agree to these terms.
 
 ## 1. Unofficial Tool
 
@@ -63,11 +63,11 @@ The App handles supported parts of JWW/JWC/DXF drawings, but it does not guarant
 
 ## 3. Pro Features and Purchases
 
-Pro features are planned to be offered through App Store in-app purchases. Final pricing, included features, refunds, and revocations are governed by App Store listings and Apple account systems.
+Pro is a one-time in-app purchase. The free 14-day trial ends without an automatic charge. Check the displayed App Store price before purchasing. Apple handles purchases, restores and refunds.
 
 ## 4. External Transmission
 
-Drawing files, AI requests, and crash diagnostics are not uploaded automatically. If the App offers AI, DWG conversion, support bundles, crash diagnostic sharing, or other features that send data outside the Mac, data is sent only after the user reviews and explicitly chooses the scope.
+This version omits AI assist, cloud DWG conversion and MCP integration. Drawings and crash diagnostics are never automatically uploaded to the developer. Users choose the contents and recipient of any support material they share. The app contacts Apple for product information and purchase status.
 
 ## 5. Prohibited Uses
 
@@ -86,4 +86,4 @@ These terms may be updated for feature changes, external transmission policy cha
 
 ## 8. Contact
 
-For general questions about these terms, open a public [GitHub Issue](https://github.com/converghub/mac-jww-site/issues) without drawings, personal data, purchase details, client information, or other confidential material.
+For questions about these terms, email [kominka.tech@gmail.com](mailto:kominka.tech@gmail.com) without attachments, or open a public [GitHub Issue](https://github.com/converghub/mac-jww-site/issues) without drawings, personal data, purchase details, client information, or other confidential material.

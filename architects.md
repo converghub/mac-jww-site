@@ -1,12 +1,12 @@
 ---
 layout: default
-title: 建築士向け JWW Viewer for Mac
+title: 建築士向け Sashigane
 permalink: /architects/
 ---
 
-# 建築士向け JWW Viewer for Mac
+# 建築士向け Sashigane
 
-JWW Viewer for Mac は、Mac で受け取った JWW/JWC 図面を開き、レイヤを確認し、PDF/DXF へ安全に渡すための非公式ビューアです。
+Sashigane は、Mac で受け取った JWW/JWC 図面を開き、レイヤを確認し、PDF/DXF へ安全に渡すための非公式ビューアです。
 
 ## Primary Workflow
 
@@ -14,7 +14,7 @@ JWW Viewer for Mac は、Mac で受け取った JWW/JWC 図面を開き、レイ
 - レイヤ表示、紙面、縮尺、警告を確認する。
 - PDF へ書き出してメール、共有フォルダ、打合せ資料へ回す。
 - DXF 変換時は互換診断で注意点を確認する。
-- 赤入れや検索が必要な場合は Pro 機能の対象として検討する。
+- 図面内の検索は無料で使えます。対応する JWW の注記を修正して保存するときは Pro を使います。
 
 ## Architect Fit
 
